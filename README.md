@@ -2,7 +2,7 @@
 
 A static clone of the Netflix India landing page, built with HTML and CSS. I made it to practise page layout with Flexbox, full-screen background images and styling buttons and inputs.
 
-**Live demo:** https://nitishkumaraashu.github.io/Netflix-Clone/
+**Preview:** not hosted online. Clone the repository and open `index.html` in a browser to see it.
 
 > **Note:** This is a personal learning project. It is not affiliated with or endorsed by Netflix. The page is static: the email box and buttons do not send or store anything. The Netflix name and logo belong to Netflix, Inc.
 
